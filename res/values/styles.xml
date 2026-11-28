@@ -11,5 +11,5 @@
         <item name="android:iconSpaceReserved">true</item>
     </style>
 
-    <style name="ActionPrimaryButton" parent="@style/Widget.MaterialComponents.Button"/>
+    <style name="ActionPrimaryButton" parent="@android:style/Widget.DeviceDefault.Button.Colored"/>
 </resources>

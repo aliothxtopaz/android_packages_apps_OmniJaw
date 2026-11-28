@@ -1,5 +1,4 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          xmlns:tools="http://schemas.android.com/tools"
     package="org.omnirom.omnijaws"
     android:versionCode="1"
     android:versionName="1.0" >
@@ -32,7 +31,7 @@
             android:exported="true"
             android:label="@string/settings_title"
             android:launchMode="singleTop"
-            android:theme="@style/Theme.SubSettingsBase" >
+            android:theme="@style/OmniJawsTheme" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -44,7 +43,7 @@
             android:exported="true"
             android:label="@string/settings_title"
             android:launchMode="singleTop"
-            android:theme="@style/Theme.SubSettingsBase" >
+            android:theme="@style/OmniJawsTheme" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -61,11 +60,6 @@
             android:exported="true"
             android:grantUriPermissions="true"
             android:readPermission="org.omnirom.omnijaws.READ_WEATHER" />
-
-        <provider
-            android:name="androidx.startup.InitializationProvider"
-            android:authorities="${applicationId}.androidx-startup"
-            tools:replace="android:authorities"/>
 
         <receiver android:name=".SystemReceiver" android:exported="false">
             <intent-filter>
@@ -174,8 +168,8 @@
 
         <activity
             android:name=".widget.WeatherAppWidgetConfigure"
-            android:theme="@style/Theme.SubSettingsBase"
-            android:exported="false">
+            android:theme="@style/OmniJawsTheme"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>

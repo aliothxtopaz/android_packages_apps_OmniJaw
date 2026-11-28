@@ -1,0 +1,45 @@
+// Copyright (C) 2026 The OmniROM Project
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//      http://www.apache.org/licenses/LICENSE-2.0
+
+android_app {
+    name: "OmniJaw",
+
+    srcs: ["src/**/*.java"],
+
+    platform_apis: true,
+    privileged: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    min_sdk_version: "25",
+    target_sdk_version: "25",
+
+    required: [
+        "default_permissions_org.omnirom.omnijaws",
+        "privapp_whitelist_com.org.omnirom.omnijaws",
+    ],
+
+    optimize: {
+        enabled: false,
+    },
+}
+
+prebuilt_etc {
+    name: "default_permissions_org.omnirom.omnijaws",
+    src: "default_permissions_org.omnirom.omnijaws.xml",
+    sub_dir: "default-permissions",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_com.org.omnirom.omnijaws",
+    src: "privapp_whitelist_com.org.omnirom.omnijaws.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
